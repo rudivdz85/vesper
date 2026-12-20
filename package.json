@@ -1,0 +1,5 @@
+{
+  "name": "vesper",
+  "private": true,
+  "workspaces": ["core", "ui"]
+}

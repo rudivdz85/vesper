@@ -1,0 +1,25 @@
+{
+  "name": "vesper-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "TZ=Africa/Johannesburg bun test",
+    "typecheck": "tsc --noEmit",
+    "seed": "bun run scripts/seed.ts",
+    "dev": "VESPER_BOOT='{\"port\":47411,\"token\":\"dev\",\"dataDir\":\".dev-data\",\"uiDir\":\"../ui/dist\",\"migrationsDir\":\"drizzle\",\"secrets\":{}}' bun run src/main.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.3",
+    "imapflow": "^2.15.0",
+    "mailparser": "^3.15.5",
+    "nodemailer": "10.6.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^7.0.2"
+  }
+}

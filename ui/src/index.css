@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* DESIGN.md tokens. Dark is the default; light follows the Mac's appearance below.
+   Spacing uses Tailwind's 4 px scale, which already holds DESIGN.md's steps: 0.5 = 2, 1 = 4, 1.5 = 6, 2 = 8, 3 = 12, 3.5 = 14, 4.5 = 18. */
+@theme {
+  --color-*: initial;
+  --color-ground: #15171a;
+  --color-band: #1f2226;
+  --color-ink: #e9eaec;
+  --color-ink-2: #a0a5ad;
+  --color-hair: #34383e;
+  --color-edge: #4b5058;
+  --color-index: #c6cad0;
+  --color-hand: #8fb1e8;
+  --color-hover: #23272b;
+  --color-ring: rgba(255, 255, 255, 0.14);
+
+  --font-sans: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-scale: -apple-system, "Helvetica Neue", sans-serif;
+
+  --text-*: initial;
+  --text-headline: 15.5px;
+  --text-headline--line-height: 1.35;
+  --text-headline--letter-spacing: -0.005em;
+  --text-body-lg: 14px;
+  --text-body-lg--line-height: 1.45;
+  --text-body: 13px;
+  --text-body--line-height: 1.45;
+  --text-title: 13px;
+  --text-title--line-height: 1.45;
+  --text-title--letter-spacing: 0.02em;
+  --text-label: 11px;
+  --text-label--line-height: 1.45;
+  --text-label--letter-spacing: 0.08em;
+  --text-caption: 11.5px;
+  --text-caption--line-height: 1.45;
+  --text-scale: 11px;
+
+  --radius-*: initial;
+  --radius-panel: 12px;
+  --radius-control: 6px;
+  --radius-row: 5px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-ground: #edeef0;
+    --color-band: #f9f9fa;
+    --color-ink: #1a1c20;
+    --color-ink-2: #555a62;
+    --color-hair: #cdd0d5;
+    --color-edge: #a9aeb6;
+    --color-index: #3b3f46;
+    --color-hand: #2d5ba6;
+    --color-hover: #e2e4e7;
+    --color-ring: rgba(0, 0, 0, 0.25);
+  }
+}
+
+@layer base {
+  :root { color-scheme: dark light; }
+  /* A classic scroll bar (a mouse is connected) takes 17 px from the viewport. The page still lays out 420 wide
+     (main is 100vw) and the bar sits over the right inset; body clips the rest, so nothing scrolls sideways.
+     html's own overflow keeps body's from passing to the viewport. */
+  html { overflow-y: auto; }
+  body {
+    overflow-x: clip;
+    background: var(--color-ground);
+    color: var(--color-ink);
+    font: 400 var(--text-body) / var(--text-body--line-height) var(--font-sans);
+    font-variant-numeric: tabular-nums;
+  }
+  /* The native window clips the corners and draws the shadow; the page draws only the 0.5 px edge ring. */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 100vw; /* the window's width, under a classic scroll bar too */
+    border-radius: var(--radius-panel);
+    box-shadow: inset 0 0 0 0.5px var(--color-ring);
+    pointer-events: none;
+  }
+  ::selection { background: var(--color-hand); color: var(--color-ground); }
+  button, a, select, input[type="checkbox"] { cursor: default; }
+  /* Focus is instant and never animated. */
+  :focus { outline: none; }
+  :focus-visible { outline: 2px solid var(--color-hand); outline-offset: 2px; }
+}
+
+@layer components {
+  .label { @apply mb-1.5 text-label font-semibold text-ink-2 uppercase; }
+  .btn { @apply h-7 rounded-control px-3.5 font-medium text-ink shadow-[inset_0_0_0_1px_var(--color-edge)] hover:bg-hover; }
+  .btn-default { @apply h-7 rounded-control bg-ink px-3.5 font-medium text-ground; }
+  /* DESIGN.md, Form controls: a field is drawn like a non-default button, with no hover fill. */
+  .field { @apply h-7 min-w-0 rounded-control bg-transparent px-2 text-ink shadow-[inset_0_0_0_1px_var(--color-edge)] placeholder:text-ink-2; }
+  /* WebKit draws its own spin buttons and select; both are drawn as the field instead. The select's chevron is in Form.tsx. */
+  .field[type="number"] { appearance: textfield; }
+  .field::-webkit-inner-spin-button, .field::-webkit-outer-spin-button { display: none; }
+  select.field { @apply appearance-none pr-6; }
+  /* DESIGN.md, Checkbox: a 16 px box with a field's ring; the check is Ink and appears with no transition. */
+  .check { @apply grid size-4 appearance-none place-items-center rounded-control bg-transparent shadow-[inset_0_0_0_1px_var(--color-edge)]; }
+  .check::after { content: ""; @apply invisible size-3 bg-ink; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9l4.5-5.5' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .check:checked::after { @apply visible; }
+  /* A whole row is one button; it is pulled 6 px into the gutter so its text stays on the 18 px inset. */
+  .row { @apply -mx-1.5 box-content grid w-full items-baseline rounded-row px-1.5 py-1 text-left hover:bg-hover; }
+}

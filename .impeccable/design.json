@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T08:38:34.000Z",
+  "title": "Design System: Vesper",
+  "extensions": {
+    "colorMeta": {
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Anthracite / Silvered Dial (dark)",
+        "canonical": "oklch(20.4% 0.0067 258)",
+        "tonalRamp": [
+          "#090B0E",
+          "#232528",
+          "#404246",
+          "#5F6165",
+          "#808286",
+          "#A2A5A9",
+          "#C6C9CE",
+          "#ECEFF3"
+        ]
+      },
+      "band-dark": {
+        "role": "neutral",
+        "displayName": "Raised Band (dark)",
+        "canonical": "oklch(25.1% 0.0088 255)",
+        "tonalRamp": [
+          "#090B0F",
+          "#222529",
+          "#3F4247",
+          "#5E6166",
+          "#7F8388",
+          "#A1A5AB",
+          "#C5C9CF",
+          "#EBEFF4"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Silver Ink / Dial Ink (dark)",
+        "canonical": "oklch(93.7% 0.0029 264)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#242526",
+          "#414244",
+          "#606163",
+          "#818284",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EDEEF0"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Brushed Ink (dark)",
+        "canonical": "oklch(72.0% 0.0129 259)",
+        "tonalRamp": [
+          "#080B11",
+          "#21252B",
+          "#3E4249",
+          "#5D6169",
+          "#7E838A",
+          "#A0A5AD",
+          "#C4C9D2",
+          "#E9EFF7"
+        ]
+      },
+      "hair-dark": {
+        "role": "neutral",
+        "displayName": "Case Step (dark)",
+        "canonical": "oklch(33.9% 0.0119 258)",
+        "tonalRamp": [
+          "#080B10",
+          "#22252B",
+          "#3E4248",
+          "#5D6268",
+          "#7E838A",
+          "#A1A5AD",
+          "#C4C9D1",
+          "#EAEFF7"
+        ]
+      },
+      "edge-dark": {
+        "role": "neutral",
+        "displayName": "Control Edge (dark)",
+        "canonical": "oklch(43.0% 0.0147 259)",
+        "tonalRamp": [
+          "#080B11",
+          "#21252C",
+          "#3D424A",
+          "#5C626A",
+          "#7D838B",
+          "#A0A5AF",
+          "#C4CAD3",
+          "#E9EFF9"
+        ]
+      },
+      "index-dark": {
+        "role": "secondary",
+        "displayName": "Applied Index (dark)",
+        "canonical": "oklch(83.8% 0.0094 258)",
+        "tonalRamp": [
+          "#090B0F",
+          "#22252A",
+          "#3F4247",
+          "#5E6167",
+          "#7F8388",
+          "#A1A5AB",
+          "#C5C9CF",
+          "#EBEFF5"
+        ]
+      },
+      "hand-dark": {
+        "role": "primary",
+        "displayName": "Blued Steel (dark)",
+        "canonical": "oklch(75.6% 0.0880 259)",
+        "tonalRamp": [
+          "#000925",
+          "#07234F",
+          "#244170",
+          "#436193",
+          "#6383B7",
+          "#85A6DD",
+          "#AACBFF",
+          "#E6EFFE"
+        ]
+      },
+      "hover-dark": {
+        "role": "neutral",
+        "displayName": "Hover (dark)",
+        "canonical": "oklch(27.0% 0.0094 248)",
+        "tonalRamp": [
+          "#080C0F",
+          "#22262A",
+          "#3E4347",
+          "#5D6266",
+          "#7E8388",
+          "#A1A6AB",
+          "#C4CACF",
+          "#EAEFF5"
+        ]
+      },
+      "ground-light": {
+        "role": "neutral",
+        "displayName": "Anthracite / Silvered Dial (light)",
+        "canonical": "oklch(94.9% 0.0029 264)",
+        "tonalRamp": [
+          "#0A0B0C",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EDEEF0"
+        ]
+      },
+      "band-light": {
+        "role": "neutral",
+        "displayName": "Raised Band (light)",
+        "canonical": "oklch(98.2% 0.0013 286)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252526",
+          "#424243",
+          "#616162",
+          "#828283",
+          "#A5A5A6",
+          "#C9C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "ink-light": {
+        "role": "neutral",
+        "displayName": "Silver Ink / Dial Ink (light)",
+        "canonical": "oklch(22.6% 0.0083 264)",
+        "tonalRamp": [
+          "#090B0F",
+          "#232529",
+          "#404247",
+          "#5F6166",
+          "#808287",
+          "#A2A5AA",
+          "#C6C9CF",
+          "#ECEEF4"
+        ]
+      },
+      "ink-2-light": {
+        "role": "neutral",
+        "displayName": "Brushed Ink (light)",
+        "canonical": "oklch(46.6% 0.0144 259)",
+        "tonalRamp": [
+          "#080B11",
+          "#21252C",
+          "#3E424A",
+          "#5C626A",
+          "#7D838B",
+          "#A0A5AE",
+          "#C4C9D3",
+          "#E9EFF8"
+        ]
+      },
+      "hair-light": {
+        "role": "neutral",
+        "displayName": "Case Step (light)",
+        "canonical": "oklch(85.7% 0.0076 260)",
+        "tonalRamp": [
+          "#090B0E",
+          "#232529",
+          "#404246",
+          "#5F6166",
+          "#808287",
+          "#A2A5AA",
+          "#C6C9CE",
+          "#ECEFF4"
+        ]
+      },
+      "edge-light": {
+        "role": "neutral",
+        "displayName": "Control Edge (light)",
+        "canonical": "oklch(74.9% 0.0128 259)",
+        "tonalRamp": [
+          "#080B11",
+          "#21252B",
+          "#3E4249",
+          "#5D6169",
+          "#7E838A",
+          "#A0A5AD",
+          "#C4C9D2",
+          "#EAEFF7"
+        ]
+      },
+      "index-light": {
+        "role": "secondary",
+        "displayName": "Applied Index (light)",
+        "canonical": "oklch(36.7% 0.0132 261)",
+        "tonalRamp": [
+          "#080B11",
+          "#22252C",
+          "#3E4249",
+          "#5D6169",
+          "#7E838A",
+          "#A0A5AE",
+          "#C4C9D2",
+          "#EAEFF8"
+        ]
+      },
+      "hand-light": {
+        "role": "primary",
+        "displayName": "Blued Steel (light)",
+        "canonical": "oklch(47.9% 0.1310 259)",
+        "tonalRamp": [
+          "#000925",
+          "#002058",
+          "#103E86",
+          "#315FAA",
+          "#5181D0",
+          "#73A5F7",
+          "#AACBFE",
+          "#E6EFFE"
+        ]
+      },
+      "hover-light": {
+        "role": "neutral",
+        "displayName": "Hover (light)",
+        "canonical": "oklch(91.8% 0.0046 258)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242527",
+          "#404244",
+          "#606164",
+          "#818285",
+          "#A3A5A8",
+          "#C7C9CC",
+          "#EDEFF2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The First item's one line."
+      },
+      "body-lg": {
+        "displayName": "Summary",
+        "purpose": "The summary under the top line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Rows and the why line."
+      },
+      "body-strong": {
+        "displayName": "Body strong",
+        "purpose": "Event times and area names."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, count buttons, the date."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The name Vesper in the top line."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase section labels."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "The source line."
+      },
+      "scale": {
+        "displayName": "Scale numerals",
+        "purpose": "Hour numerals on the day scale (SVG)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "window-dark",
+        "value": "0 14px 34px rgba(0,0,0,.45), 0 0 0 .5px rgba(255,255,255,.14)",
+        "purpose": "The mockup's stand-in for the native window shadow (dark). In the app the window draws the drop shadow; the page draws only the edge as inset 0 0 0 .5px rgba(255,255,255,.14)."
+      },
+      {
+        "name": "window-light",
+        "value": "0 14px 34px rgba(0,0,0,.22), 0 0 0 .5px rgba(0,0,0,.25)",
+        "purpose": "As above, light. Page edge: inset 0 0 0 .5px rgba(0,0,0,.25)."
+      },
+      {
+        "name": "control-edge",
+        "value": "inset 0 0 0 1px var(--edge)",
+        "purpose": "The ring on non-default buttons. Not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "exit",
+        "value": "140ms outCubic",
+        "purpose": "An acted-on item leaves: opacity 1 to 0."
+      },
+      {
+        "name": "enter",
+        "value": "200ms outQuart",
+        "purpose": "New content arrives: opacity 0 to 1, translateY 4px to 0."
+      },
+      {
+        "name": "settle",
+        "value": "240ms outQuart",
+        "purpose": "Rows below a removed row move up into its place (translateY)."
+      },
+      {
+        "name": "distance",
+        "value": "4px",
+        "purpose": "The only travel distance."
+      },
+      {
+        "name": "reduce-motion",
+        "value": "0ms",
+        "purpose": "Under Reduce Motion nothing animates."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button-default",
+      "description": "The first action in every row; Return triggers it.",
+      "html": "<button class=\"ds-btn-default\">Open</button>",
+      "css": ".ds-btn-default { font: 500 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; font-variant-numeric: tabular-nums; height: 28px; padding: 0 14px; border: 0; border-radius: 6px; background: #E9EAEC; color: #15171A; cursor: default; } .ds-btn-default:focus { outline: none; } .ds-btn-default:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "The other actions, after the default.",
+      "html": "<button class=\"ds-btn\">Done</button>",
+      "css": ".ds-btn { font: 500 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; height: 28px; padding: 0 14px; border: 0; border-radius: 6px; background: transparent; color: #E9EAEC; box-shadow: inset 0 0 0 1px #4B5058; cursor: default; } .ds-btn:hover { background: #23272B; } .ds-btn:focus { outline: none; } .ds-btn:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Text, password and number fields, the text area and the select in Settings; drawn like a non-default button, no hover fill. Number fields show no spin buttons; the select has its own up-and-down chevron in Second ink.",
+      "html": "<input class=\"ds-field\" value=\"07:00\" aria-label=\"Morning brief\">",
+      "css": ".ds-field { font: 400 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; font-variant-numeric: tabular-nums; height: 28px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: #E9EAEC; box-shadow: inset 0 0 0 1px #4B5058; } .ds-field::placeholder { color: #A0A5AD; } .ds-field:focus { outline: none; } .ds-field:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "First Band",
+      "kind": "card",
+      "refersTo": "first-band",
+      "description": "The one raised surface: the item to do first, with its actions.",
+      "html": "<div class=\"ds-band\"><p class=\"ds-lab\">First</p><p class=\"ds-what\">Reply to the venue about Saturday’s load-in.</p><p class=\"ds-why\">They need an answer before 12:00.</p><div class=\"ds-actions\"><button class=\"ds-d\">Open</button><button class=\"ds-b\">Done</button><button class=\"ds-b\">Later</button></div></div>",
+      "css": ".ds-band { font: 400 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; font-variant-numeric: tabular-nums; background: #1F2226; color: #E9EAEC; border-top: 1px solid #34383E; border-bottom: 1px solid #34383E; padding: 12px 18px 14px; width: 384px; } .ds-band p { margin: 0; } .ds-lab { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #A0A5AD; margin-bottom: 6px !important; } .ds-what { font-size: 15.5px; font-weight: 600; line-height: 1.35; letter-spacing: -.005em; } .ds-why { margin-top: 2px !important; color: #A0A5AD; } .ds-actions { display: flex; gap: 8px; margin-top: 12px; } .ds-actions button { font: 500 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; height: 28px; padding: 0 14px; border: 0; border-radius: 6px; cursor: default; } .ds-d { background: #E9EAEC; color: #15171A; } .ds-b { background: transparent; color: #E9EAEC; box-shadow: inset 0 0 0 1px #4B5058; } .ds-b:hover { background: #23272B; } .ds-actions button:focus { outline: none; } .ds-actions button:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Needs You Row",
+      "kind": "custom",
+      "refersTo": "row",
+      "description": "A list row; the whole row is one button.",
+      "html": "<button class=\"ds-row\"><span class=\"ds-area\">Harbour</span><span>Supplier queries an invoice</span></button>",
+      "css": ".ds-row { display: grid; grid-template-columns: 70px 1fr; align-items: baseline; width: 384px; padding: 4px 6px; border: 0; border-radius: 5px; background: transparent; color: #E9EAEC; font: 400 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; text-align: left; cursor: default; } .ds-row:hover { background: #23272B; } .ds-area { font-weight: 600; } .ds-row:focus { outline: none; } .ds-row:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Counts Strip",
+      "kind": "nav",
+      "refersTo": "count-button",
+      "description": "Handled and Can wait, each opening a plain list.",
+      "html": "<div class=\"ds-counts\"><button>Handled · 41</button><button>Can wait · 17</button></div>",
+      "css": ".ds-counts { display: grid; grid-template-columns: 1fr 1fr; width: 420px; border-top: 1px solid #34383E; border-bottom: 1px solid #34383E; background: #15171A; } .ds-counts button { font: 500 13px/1.45 -apple-system, \"SF Pro Text\", \"Helvetica Neue\", sans-serif; font-variant-numeric: tabular-nums; padding: 9px 18px; border: 0; background: transparent; color: #E9EAEC; text-align: center; cursor: default; } .ds-counts button + button { border-left: 1px solid #34383E; } .ds-counts button:hover { background: #23272B; } .ds-counts button:focus { outline: none; } .ds-counts button:focus-visible { outline: 2px solid #8FB1E8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Day Scale",
+      "kind": "custom",
+      "refersTo": "day-scale",
+      "description": "07:00 to 19:00 at 32px per hour; event markers and the now hand. Hidden from VoiceOver.",
+      "html": "<svg class=\"ds-scale\" viewBox=\"0 0 384 36\" aria-hidden=\"true\"><path d=\"M0 20.5H384\" stroke=\"currentColor\" stroke-opacity=\".45\"/><path d=\"M0.5 13V20.5M32.5 13V20.5M64.5 13V20.5M96.5 13V20.5M128.5 13V20.5M160.5 13V20.5M192.5 13V20.5M224.5 13V20.5M256.5 13V20.5M288.5 13V20.5M320.5 13V20.5M352.5 13V20.5M383.5 13V20.5\" stroke=\"currentColor\"/><path d=\"M16.5 17V20.5M48.5 17V20.5M80.5 17V20.5M112.5 17V20.5M144.5 17V20.5M176.5 17V20.5M208.5 17V20.5M240.5 17V20.5M272.5 17V20.5M304.5 17V20.5M336.5 17V20.5M368.5 17V20.5\" stroke=\"currentColor\" stroke-opacity=\".6\"/><rect x=\"94.5\" y=\"6\" width=\"4\" height=\"14.5\" fill=\"currentColor\"/><rect x=\"238.5\" y=\"6\" width=\"4\" height=\"14.5\" fill=\"currentColor\"/><g fill=\"currentColor\" text-anchor=\"middle\"><text x=\"32.5\" y=\"33\">08</text><text x=\"96.5\" y=\"33\">10</text><text x=\"160.5\" y=\"33\">12</text><text x=\"224.5\" y=\"33\">14</text><text x=\"288.5\" y=\"33\">16</text><text x=\"352.5\" y=\"33\">18</text></g><path d=\"M22.9 3V25\" stroke=\"#8FB1E8\" stroke-width=\"1.5\"/><circle cx=\"22.9\" cy=\"3\" r=\"2\" fill=\"#8FB1E8\"/></svg>",
+      "css": ".ds-scale { display: block; width: 384px; height: 36px; color: #C6CAD0; background: #15171A; font: 500 11px -apple-system, \"Helvetica Neue\", sans-serif; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Day Scale",
+    "overview": "A watch dial's chapter ring, unrolled into one straight scale from 07:00 to 19:00 that never changes length. Today's events stand on it as applied markers and a thin blued hand marks now, so the shape of the day reads before any words. Everything else is a quiet anthracite dial face: silver ink, one band for the one thing first, hairlines where a watchmaker would put a step in the case.",
+    "keyCharacteristics": [
+      "Fixed 420 × 568 pt panel, 12 pt corners, the same shape every time.",
+      "One band (the First item) is the only raised surface; everything else sits on the ground.",
+      "The day scale is a picture of the Today list, hidden from VoiceOver. The list is the source of truth.",
+      "Blued steel appears in exactly three places: the now hand, the focus ring, text selection.",
+      "Tabular figures everywhere."
+    ],
+    "rules": [
+      {
+        "name": "The Blued Steel Rule",
+        "body": "The hand colour is used for the now hand, the focus ring and selection, and nothing else. No links, badges, icons or counts in it.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Alarm Rule",
+        "body": "No red, amber or green anywhere. Counts, failing sources and deadlines are plain ink. A failing source shows in the menu-bar icon's shape, not a colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "No second family, no italics, no sizes outside this table. Hierarchy comes from weight and the Second ink.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Band Rule",
+        "body": "Only the First item sits on Band. No other card, box or raised surface in the panel.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the panel at 420 × 568 pt with 12 pt corners, and scroll inside it when content runs long.",
+      "Do put the default action first in every action row, filled in Ink, and let Return trigger it.",
+      "Do use Hand (#8FB1E8 dark, #2D5BA6 light) only for the now hand, the focus ring and selection.",
+      "Do set every number in tabular figures.",
+      "Do give every button and row cursor: default; the pointing hand never appears.",
+      "Do keep the day scale aria-hidden and the list beneath it complete."
+    ],
+    "donts": [
+      "Don't add a HUD, sci-fi glow, scan lines, or anything from the Bond films.",
+      "Don't colour a count, a deadline or a failing source red, amber or green.",
+      "Don't add a second raised surface, card or shadow inside the panel.",
+      "Don't animate anything but opacity and transform, and nothing at all under Reduce Motion.",
+      "Don't animate focus rings or hover fills.",
+      "Don't show more than three actions on anything."
+    ]
+  }
+}

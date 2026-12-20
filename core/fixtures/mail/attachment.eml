@@ -1,0 +1,19 @@
+From: Lee Park <lee@example.test>
+To: Jo Mensah <jo@example.test>
+Subject: Quote attached
+Date: Fri, 11 Dec 2026 15:00:00 +0200
+Message-ID: <quote-1@example.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="bnd"
+
+--bnd
+Content-Type: text/plain; charset=utf-8
+
+The quote is attached.
+--bnd
+Content-Type: application/pdf; name="quote.pdf"
+Content-Disposition: attachment; filename="quote.pdf"
+Content-Transfer-Encoding: base64
+
+cGxhY2Vob2xkZXIgcGRmIGJ5dGVz
+--bnd--

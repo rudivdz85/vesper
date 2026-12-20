@@ -1,0 +1,17 @@
+node_modules
+dist
+.build
+*.db*
+.env*
+*.app
+.dev-data
+mac/build/
+mac/.build/
+.superpowers/
+mac/Models/voice/
+tools/voice-check/data/
+tools/hey-vesper-model/.venv/
+tools/hey-vesper-model/.env.local
+tools/hey-vesper-model/out/
+tools/hey-vesper-model/.cache/
+tools/hey-vesper-model/out4/

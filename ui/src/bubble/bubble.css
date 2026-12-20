@@ -1,0 +1,24 @@
+/* Colours: the panel's, from src/index.css (ground, ring, index, hand). */
+:root { --ground: #15171a; --ring: rgba(255, 255, 255, 0.14); --index: #c6cad0; --hand: #8fb1e8; }
+@media (prefers-color-scheme: light) {
+  :root { --ground: #edeef0; --ring: rgba(0, 0, 0, 0.25); --index: #3b3f46; --hand: #2d5ba6; }
+}
+html, body { margin: 0; background: transparent; }
+/* The window is 64 x 72: an 8 pt top margin, then the bezel. */
+body { display: flex; align-items: flex-end; width: 64px; height: 72px; overflow: hidden; }
+button { display: block; width: 64px; height: 64px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: default; }
+/* Focus is instant and never animated (DESIGN.md). */
+button:focus:not(:focus-visible) { outline: none; }
+/* Inside the bezel: the 64 x 72 window would clip a ring drawn outside it. */
+button:focus-visible { outline: 2px solid var(--hand); outline-offset: -2px; }
+svg { display: block; }
+.face { fill: var(--ground); stroke: var(--ring); stroke-width: 0.8; }
+.tick, .inner, .outer { stroke: var(--index); }
+.inner, .outer { transform-box: fill-box; }
+.inner { transform-origin: 50% 0; }
+.outer { transform-origin: 50% 100%; }
+.hand { transform-box: view-box; transform-origin: 60px 60px; }
+.hand line { stroke: var(--hand); stroke-width: 1.6; stroke-linecap: round; }
+.hand circle { fill: var(--hand); }
+.centre { fill: var(--index); }
+[role="status"] { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

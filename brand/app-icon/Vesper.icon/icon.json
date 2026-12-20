@@ -1,0 +1,5 @@
+{
+  "fill" : { "linear-gradient" : [ "srgb:0.16471,0.18039,0.20392,1.00000", "srgb:0.07059,0.07843,0.09020,1.00000" ] },
+  "groups" : [ { "layers" : [ { "image-name" : "mark.svg", "name" : "mark" } ] } ],
+  "supported-platforms" : { "squares" : "shared" }
+}

@@ -1,0 +1,33 @@
+{
+  "originHash" : "61268a33fa6ad11b118529526f33058c7a761c168a5abddb177c764e3bf70d24",
+  "pins" : [
+    {
+      "identity" : "fluidaudio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/FluidInference/FluidAudio.git",
+      "state" : {
+        "revision" : "a4a2679591e9c9c2fa73c417f60c5cdc1930bdfb",
+        "version" : "0.18.7"
+      }
+    },
+    {
+      "identity" : "livekit-wakeword",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/livekit/livekit-wakeword",
+      "state" : {
+        "revision" : "e8a324c467330afb3ed458982eff17779cbaf7d7",
+        "version" : "2.2.0"
+      }
+    },
+    {
+      "identity" : "onnxruntime-swift-package-manager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tryAGI/onnxruntime-swift-package-manager",
+      "state" : {
+        "revision" : "39ec45a96a53b3cacbef38a6fbf0fb27fa6d5369",
+        "version" : "1.24.2"
+      }
+    }
+  ],
+  "version" : 3
+}

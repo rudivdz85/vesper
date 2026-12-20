@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Vesper bubble: the look</title>
+<style>
+:root{--ground:#15171A;--band:#1F2226;--ink:#E9EAEC;--ink2:#A0A5AD;--hair:#34383E;--edge:#4B5058;--index:#C6CAD0;--hand:#8FB1E8}
+*{box-sizing:border-box}
+body{margin:0;background:#0c0d0f;color:var(--ink);font:13px/1.45 -apple-system,"SF Pro Text","Helvetica Neue",sans-serif;font-variant-numeric:tabular-nums;padding:28px 32px 48px}
+::selection{background:var(--hand);color:var(--ground)}
+h1{font-size:15.5px;font-weight:600;margin:0 0 4px;letter-spacing:-.005em}
+.sub{color:var(--ink2);margin:0 0 22px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1240px}
+.opt{background:var(--ground);border-radius:12px;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.14);overflow:hidden;cursor:default}
+.opt.selected{outline:2px solid var(--hand);outline-offset:3px}
+.scene{height:132px;position:relative;background:linear-gradient(160deg,#30343b,#1a1c20 70%);border-bottom:1px solid var(--hair)}
+.menubar{height:24px;background:rgba(22,24,27,.82);display:flex;justify-content:flex-end;align-items:center;gap:14px;padding:0 12px;color:var(--ink2);font-size:12px}
+.menubar svg{display:block}
+.small{position:absolute;top:32px;right:10px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+.big{height:250px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--hair)}
+.states{display:flex;gap:14px;padding:12px 18px 0;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.states span.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.body{padding:8px 18px 18px}
+.body h2{margin:0 0 4px;font-size:13px;font-weight:600}
+.body p{margin:0 0 6px;color:var(--ink2)}
+.body ul{margin:6px 0 0;padding-left:16px;color:var(--ink2)}
+.body li{margin:2px 0}
+.letter{font-weight:600;color:var(--ink)}
+.note{max-width:760px;color:var(--ink2);margin-top:22px}
+</style></head>
+<body>
+<h1>The bubble: which shape should Vesper's listening and speaking take?</h1>
+<p class="sub">All three use Vesper's own colours: anthracite, silver ink and one touch of blued steel. None of them glows. Each one cycles on its own through <b>listening → thinking → speaking</b>. The scene at the top shows it at real size under the menu bar; the large view shows the detail. Click the one you like.</p>
+
+<div class="grid">
+  <div class="opt" data-choice="a" onclick="toggleSelect(this)">
+    <div class="scene"><div class="menubar"><span>Thu 18 Dec 15:42</span><svg width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke="#C6CAD0"><circle cx="8.5" cy="9.5" r="6.25" stroke-width="1.5"/><path d="M8.5 9.5L5.6 7.4" stroke-width="1.5" stroke-linecap="round"/><path d="M8.5 4.6V6" stroke-width="1.25"/></g><circle cx="8.5" cy="9.5" r="1.1" fill="#C6CAD0"/></svg></div>
+      <svg class="small" id="a-small" width="64" height="64" viewBox="0 0 120 120"></svg></div>
+    <div class="big"><svg id="a-big" width="210" height="210" viewBox="0 0 120 120"></svg></div>
+    <div class="states" id="a-states"><span>Listening</span><span>Thinking</span><span>Speaking</span></div>
+    <div class="body"><h2 class="h3"><span class="letter">A</span> · The bezel</h2>
+      <p>A watch's chapter ring of 60 ticks, the same idea Vesper's design is built on. It's the Jarvis ring, made from a watch.</p>
+      <ul><li>Listening: the ticks reach <b>inward</b> as you speak, taking your words in.</li>
+      <li>Thinking: a blued-steel hand sweeps round, like a chronograph.</li>
+      <li>Speaking: the ticks reach <b>outward</b> with her voice.</li></ul></div>
+  </div>
+
+  <div class="opt" data-choice="b" onclick="toggleSelect(this)">
+    <div class="scene"><div class="menubar"><span>Thu 18 Dec 15:42</span><svg width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke="#C6CAD0"><circle cx="8.5" cy="9.5" r="6.25" stroke-width="1.5"/><path d="M8.5 9.5L5.6 7.4" stroke-width="1.5" stroke-linecap="round"/><path d="M8.5 4.6V6" stroke-width="1.25"/></g><circle cx="8.5" cy="9.5" r="1.1" fill="#C6CAD0"/></svg></div>
+      <svg class="small" id="b-small" width="64" height="64" viewBox="0 0 120 120"></svg></div>
+    <div class="big"><svg id="b-big" width="210" height="210" viewBox="0 0 120 120"></svg></div>
+    <div class="states" id="b-states"><span>Listening</span><span>Thinking</span><span>Speaking</span></div>
+    <div class="body"><h2 class="h3"><span class="letter">B</span> · The rings</h2>
+      <p>Three thin, open rings turning at different speeds around a silver core. This one is closest to the films.</p>
+      <ul><li>Listening: the rings turn slowly and the core follows your voice.</li>
+      <li>Thinking: the rings turn faster and against each other, in blued steel.</li>
+      <li>Speaking: the core swells and settles with her voice.</li></ul></div>
+  </div>
+
+  <div class="opt" data-choice="c" onclick="toggleSelect(this)">
+    <div class="scene"><div class="menubar"><span>Thu 18 Dec 15:42</span><svg width="18" height="18" viewBox="0 0 18 18"><g fill="none" stroke="#C6CAD0"><circle cx="8.5" cy="9.5" r="6.25" stroke-width="1.5"/><path d="M8.5 9.5L5.6 7.4" stroke-width="1.5" stroke-linecap="round"/><path d="M8.5 4.6V6" stroke-width="1.25"/></g><circle cx="8.5" cy="9.5" r="1.1" fill="#C6CAD0"/></svg></div>
+      <svg class="small" id="c-small" width="176" height="44" viewBox="0 0 200 50"></svg></div>
+    <div class="big"><svg id="c-big" width="340" height="85" viewBox="0 0 200 50"></svg></div>
+    <div class="states" id="c-states"><span>Listening</span><span>Thinking</span><span>Speaking</span></div>
+    <div class="body"><h2 class="h3"><span class="letter">C</span> · The capsule</h2>
+      <p>A small pill with Vesper's dial on the left and a row of ticks, borrowed from the day scale, that moves like a waveform.</p>
+      <ul><li>Listening and speaking: the ticks follow the voice.</li>
+      <li>Thinking: one blued-steel tick travels along the row.</li>
+      <li>It's wider, so a "Show text" button fits inside it.</li></ul></div>
+  </div>
+</div>
+
+<p class="note">Throughout: under the Mac's Reduce Motion setting nothing moves, and the state shows only as a still drawing. The light appearance uses the same shapes on the silvered dial. Where the bubble sits, and how you get to the text, come next.</p>
+
+<script>
+const NS="http://www.w3.org/2000/svg";
+const C={ground:"#15171A",index:"#C6CAD0",hand:"#8FB1E8",edge:"rgba(255,255,255,.14)"};
+const el=(p,tag,attrs)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);p.appendChild(e);return e};
+
+// One cycle: hidden, listening, thinking, speaking, gone.
+const PH=[["hidden",0.9],["listening",3.4],["thinking",2.8],["speaking",4.6],["leaving",0.4]];
+const TOTAL=PH.reduce((s,p)=>s+p[1],0);
+function phase(t){let x=t%TOTAL;for(const [n,d] of PH){if(x<d)return{n,p:x/d,x};x-=d}return{n:"hidden",p:0,x:0}}
+// A made-up voice: syllables about 4 a second, words with short gaps.
+function voice(t,seed){const syl=Math.pow(Math.max(0,Math.sin(t*2*Math.PI*(3.8+seed*.6))),.7);const env=.55+.45*Math.sin(t*1.3+seed*3);const gate=Math.sin(t*.95+seed)>-.55?1:.08;return syl*env*gate}
+const noise=(i,t)=>.35+.65*Math.abs(Math.sin(i*.91+t*4.7)*Math.cos(i*.37-t*2.1));
+const ease=x=>1-Math.pow(1-x,4);
+let lvA=0,lvB=0,lvC=0; const smooth=(prev,v,k)=>prev+(v-prev)*k;
+
+// A: the bezel
+function buildA(svg){el(svg,"circle",{cx:60,cy:60,r:57,fill:C.ground,stroke:C.edge,"stroke-width":.8});const ticks=[];for(let i=0;i<60;i++)ticks.push(el(svg,"line",{stroke:C.index,"stroke-width":i%5?1.1:1.8,"stroke-linecap":"butt"}));const hand=el(svg,"g",{});el(hand,"line",{x1:60,y1:64,x2:60,y2:25,stroke:C.hand,"stroke-width":1.6,"stroke-linecap":"round"});el(hand,"circle",{cx:60,cy:25,r:2.4,fill:C.hand});el(svg,"circle",{cx:60,cy:60,r:2.6,fill:C.index});return{ticks,hand,svg}}
+function drawA(o,ph,lv,t){const a=ph.n==="hidden"?0:ph.n==="leaving"?1-ph.p:ph.n==="listening"?Math.min(1,ph.x/.2):1;o.svg.style.opacity=ease(a);o.svg.style.transform=`scale(${.96+.04*ease(a)})`;
+ o.ticks.forEach((l,i)=>{const ang=i*6*Math.PI/180,s=Math.sin(ang),c=-Math.cos(ang);let rIn=i%5?41:37,rOut=46,op=i%5?.55:.85;
+  if(ph.n==="listening"){rIn-=lv*noise(i,t)*13;op=.55+.45*lv*noise(i,t)}
+  if(ph.n==="speaking"){rOut+=lv*noise(i,t)*9;op=.6+.4*lv*noise(i,t)}
+  if(ph.n==="thinking"){op=i%5?.38:.6}
+  l.setAttribute("x1",60+s*rIn);l.setAttribute("y1",60+c*rIn);l.setAttribute("x2",60+s*rOut);l.setAttribute("y2",60+c*rOut);l.setAttribute("opacity",op)});
+ const think=ph.n==="thinking";o.hand.setAttribute("opacity",think?Math.min(1,ph.x/.15):0);o.hand.setAttribute("transform",`rotate(${(ph.x*150)%360} 60 60)`)}
+
+// B: the rings
+function buildB(svg){el(svg,"circle",{cx:60,cy:60,r:57,fill:C.ground,stroke:C.edge,"stroke-width":.8});const rings=[[47,1.2,.55,"220 75"],[39,1.6,.7,"150 95"],[31,1,.5,"60 135"]].map(([r,w,op,d])=>{const g=el(svg,"g",{});const c=el(g,"circle",{cx:60,cy:60,r,fill:"none",stroke:C.index,"stroke-width":w,"stroke-dasharray":d,opacity:op,"stroke-linecap":"round"});return{g,c,op}});const core=el(svg,"circle",{cx:60,cy:60,r:8,fill:C.index});return{rings,core,svg}}
+let rotB=[0,0,0];
+function drawB(o,ph,lv,t,dt){const a=ph.n==="hidden"?0:ph.n==="leaving"?1-ph.p:ph.n==="listening"?Math.min(1,ph.x/.2):1;o.svg.style.opacity=ease(a);o.svg.style.transform=`scale(${.96+.04*ease(a)})`;
+ const think=ph.n==="thinking";const sp=think?[160,-220,300]:[18,-26,40];
+ o.rings.forEach((r,i)=>{rotB[i]+=sp[i]*dt;r.g.setAttribute("transform",`rotate(${rotB[i]} 60 60)`);r.c.setAttribute("stroke",think?C.hand:C.index)});
+ let rr=7;if(ph.n==="listening")rr=7+lv*6;if(ph.n==="speaking")rr=9+lv*12;if(think)rr=6;o.core.setAttribute("r",rr);o.core.setAttribute("opacity",think?.5:.95)}
+
+// C: the capsule
+function buildC(svg){el(svg,"rect",{x:1,y:1,width:198,height:48,rx:24,fill:C.ground,stroke:C.edge,"stroke-width":.8});const icon=el(svg,"g",{transform:"translate(13 11) scale(1.55)"});icon.innerHTML='<g fill="none" stroke="#C6CAD0"><circle cx="8.5" cy="9.5" r="6.25" stroke-width="1.3"/><path d="M8.5 9.5L5.6 7.4" stroke-width="1.3" stroke-linecap="round"/><path d="M8.5 4.6V6" stroke-width="1.1"/></g><circle cx="8.5" cy="9.5" r="1.1" fill="#C6CAD0"/>';const ticks=[];for(let i=0;i<30;i++)ticks.push(el(svg,"line",{x1:56+i*4.6,x2:56+i*4.6,stroke:C.index,"stroke-width":1.4,"stroke-linecap":"round"}));return{ticks,svg}}
+function drawC(o,ph,lv,t){const a=ph.n==="hidden"?0:ph.n==="leaving"?1-ph.p:ph.n==="listening"?Math.min(1,ph.x/.2):1;o.svg.style.opacity=ease(a);o.svg.style.transform=`scale(${.97+.03*ease(a)})`;
+ const think=ph.n==="thinking";const pos=(ph.x*12)%30;
+ o.ticks.forEach((l,i)=>{let h=2.5;if(ph.n==="listening"||ph.n==="speaking")h=2.5+lv*noise(i,t)*15;const near=think&&Math.abs(i-pos)<.6;if(think)h=near?7:2;l.setAttribute("y1",25-h);l.setAttribute("y2",25+h);l.setAttribute("stroke",near?C.hand:C.index);l.setAttribute("opacity",think&&!near?.4:.85)})}
+
+const A=[buildA(document.getElementById("a-small")),buildA(document.getElementById("a-big"))];
+const B=[buildB(document.getElementById("b-small")),buildB(document.getElementById("b-big"))];
+const Cc=[buildC(document.getElementById("c-small")),buildC(document.getElementById("c-big"))];
+for(const s of document.querySelectorAll("svg.small,.big svg"))s.style.transformOrigin="center";
+const labels=n=>["listening","thinking","speaking"].indexOf(n);
+function setStates(id,n){document.querySelectorAll(`#${id} span`).forEach((s,i)=>s.classList.toggle("on",i===labels(n)))}
+
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches||new URLSearchParams(location.search).has("t");
+let last=performance.now(),start=last;
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;const t=(now-start)/1000;
+ const pa=phase(t),pb=phase(t+.3),pc=phase(t+.6);
+ const target=ph=>ph.n==="listening"||ph.n==="speaking"?voice(t,ph.n==="speaking"?.7:0):0;
+ lvA=smooth(lvA,target(pa),.25);lvB=smooth(lvB,target(pb),.25);lvC=smooth(lvC,target(pc),.25);
+ A.forEach(o=>drawA(o,pa,lvA,t));B.forEach(o=>drawB(o,pb,lvB,t,dt));Cc.forEach(o=>drawC(o,pc,lvC,t));
+ setStates("a-states",pa.n);setStates("b-states",pb.n);setStates("c-states",pc.n);
+ if(!reduce)requestAnimationFrame(frame)}
+const fixed=new URLSearchParams(location.search).get("t");
+if(fixed!==null){for(let k=0;k<40;k++){start=0;last=Number(fixed)*1000-(40-k)*16;frame(Number(fixed)*1000-(39-k)*16)}}
+else requestAnimationFrame(frame);
+</script>
+</body></html>
